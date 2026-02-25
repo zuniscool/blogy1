@@ -1,0 +1,35 @@
+---
+title: "MDX 블로그 시작하기"
+date: "2026-02-25"
+description: "파일 기반(MDX + Git)으로 첫 글을 등록하는 예시입니다."
+tags:
+  - nextjs
+  - mdx
+  - blog
+draft: false
+---
+
+# 첫 번째 글
+
+이 블로그는 `content/posts/*.mdx` 파일을 읽어서 글 목록과 상세 페이지를 만듭니다.
+
+## 등록 흐름
+
+1. 새 `.mdx` 파일을 만든다.
+2. frontmatter를 작성한다.
+3. 본문을 작성한다.
+4. Git으로 커밋/푸시한다.
+
+> 나중에 필요하면 CMS로 옮기고, 지금은 파일 기반으로 빠르게 운영할 수 있습니다.
+
+## MDX 장점
+
+- Markdown 문법으로 빠르게 작성 가능
+- 필요하면 React 컴포넌트도 포함 가능
+- Git 히스토리로 변경 추적 가능
+
+```tsx
+export function Callout({ children }: { children: React.ReactNode }) {
+  return <div>{children}</div>;
+}
+```

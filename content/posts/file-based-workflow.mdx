@@ -1,0 +1,31 @@
+---
+title: "파일 기반 블로그 운영 워크플로우"
+date: "2026-02-24"
+description: "초기 운영에 적합한 Git + MDX 워크플로우 정리"
+tags:
+  - workflow
+  - git
+draft: false
+---
+
+## 왜 파일 기반으로 시작하나
+
+초기 블로그는 콘텐츠 수보다 **속도**와 **단순성**이 중요합니다.
+
+- 인프라 복잡도 감소
+- 운영 비용 감소
+- 로컬/리뷰/배포 흐름이 명확함
+
+## 추천 디렉터리 규칙
+
+- `content/posts/*.mdx`: 게시 글
+- `app/posts/[slug]/page.tsx`: 글 상세 라우트
+- `lib/posts.ts`: 파일 로딩/파싱 로직
+- `scripts/new-post.mjs`: 새 글 템플릿 생성
+
+## 다음 확장 후보
+
+- 카테고리/태그 페이지
+- 검색
+- RSS/사이트맵
+- 초안 관리(`draft: true`)
